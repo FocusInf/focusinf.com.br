@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Termo de Uso — FOCUS PROTECT (1.4-ready)</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --text: #142133;
+      --muted: #4a5b73;
+      --border: #d9e2ec;
+      --accent: #0f5f7a;
+      --notice-bg: #eef6fa;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+      box-shadow: 0 2px 10px rgba(20, 33, 51, 0.05);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    .brand {
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 8px;
+    }
+    h1 {
+      font-size: 1.45rem;
+      line-height: 1.3;
+      margin: 0 0 14px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      font-size: 0.92rem;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    nav a:hover, nav a:focus-visible { text-decoration: underline; }
+    nav a[aria-current="page"] {
+      color: var(--text);
+      text-decoration: underline;
+    }
+    .meta {
+      background: var(--notice-bg);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+    }
+    .meta p { margin: 0 0 8px; }
+    .meta p:last-child { margin-bottom: 0; }
+    section { margin: 22px 0; }
+    h2 {
+      font-size: 1.12rem;
+      color: var(--accent);
+      margin: 0 0 10px;
+      padding-top: 4px;
+    }
+    p {
+      margin: 0 0 10px;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+      overflow-wrap: anywhere;
+    }
+    footer code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.84rem;
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: var(--text);
+    }
+    @media (min-width: 640px) {
+      .container { padding: 36px 40px; }
+      h1 { font-size: 1.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <p class="brand">FOCUS PROTECT — Documentação Legal</p>
+      <h1>Termo de Uso, Declaração de Licitude, Aceite Eletrônico e Responsabilidade do Usuário — FOCUS PROTECT</h1>
+      <nav aria-label="Documentos legais">
+        <a href="termo-de-uso.html" aria-current="page">Termo de Uso</a>
+        <a href="politica-de-privacidade.html">Política de Privacidade</a>
+        <a href="exclusao-de-conta.html">Exclusão de Conta e Dados</a>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+        <div class="meta">
+          <p>Versão do documento: 1.4-ready</p>
+          <p>Aplicação: FOCUS PROTECT (Cliente Android distribuído via Google Play Store, infraestrutura de backend/API e Painel Web)</p>
+          <p>Titular / Responsável pelo fornecimento: Luiz Lúcio de Andrade (pessoa física, Cuiabá — Mato Grosso, Brasil)</p>
+          <p>Canal oficial de suporte, privacidade e exclusão de conta: <a href="mailto:focus.inf31@gmail.com">focus.inf31@gmail.com</a></p>
+          <p>Ressalva de pré-publicação: este documento encontra-se em versão de pré-publicação técnica e poderá passar por validação final de advogado inscrito na OAB antes da distribuição pública ampla.</p>
+        </div>
+
+        <section>
+          <h2>Cláusula 1 — Aceite expresso, fluxo autenticado e vínculo probatório</h2>
+          <p>1.1. O acesso, o vínculo de aparelho e a utilização do FOCUS PROTECT — inclusive em fase de teste na Google Play Store — dependem de autenticação prévia da conta e de aceite livre, expresso, inequívoco e registrado deste Termo (sem caixa pré-marcada), antes da liberação das funcionalidades e do painel.</p>
+          <p>1.2. A exigência de aceite válido deve ser imposta também na infraestrutura de backend/API antes da liberação de sessões ou operações vinculadas, não se limitando à interface do cliente Android ou do Painel Web.</p>
+          <p>1.3. No ato do aceite, o backend registrará os metadados mínimos de auditoria e integridade: acceptance_id, account_id, installation_id, accepted_full_name, verified_email, accepted_at, terms_version, terms_sha256, privacy_policy_version, app_version e acceptance_channel (android ou web).</p>
+          <p>1.4. O usuário poderá consultar e baixar uma cópia do Termo aceito diretamente na tela de aceite e na área da conta, além de receber cópia automática no e-mail verificado associado ao cadastro (com terms_version e terms_sha256), sem travar o acesso em caso de atraso temporário de SMTP.</p>
+          <p>1.5. Caso o usuário não concorde com qualquer cláusula, deverá abster-se de usar o sistema, revogar permissões, desvincular o aparelho e desinstalar o aplicativo.</p>
+        </section>
+
+        <section>
+          <h2>Cláusula 2 — Finalidade lícita, dispositivos próprios e vedações absolutas</h2>
+          <p>2.1. Na versão atual, o FOCUS PROTECT destina-se exclusivamente a finalidades lícitas de proteção, segurança, localização, conectividade (incluindo telemetria e indicador vpn_active), recuperação e gestão de dispositivos próprios do usuário.</p>
+          <p>2.2. É expressamente proibido utilizar o sistema para monitoramento oculto, vigilância clandestina, espionagem, perseguição, ameaça, captação indevida de dados/tela/áudio/vídeo/fotografia, acesso não autorizado, invasão, burla de controles ou qualquer ilícito civil, administrativo, trabalhista ou penal.</p>
+          <p>2.3. A ativação de recursos sensíveis exige divulgações claras e autorizações específicas em tempo de execução no Android.</p>
+        </section>
+
+        <section>
+          <h2>Cláusula 3 — Identificação, declaração de veracidade e papéis na LGPD</h2>
+          <p>3.1. O usuário deverá informar nome completo e e-mail verificado (sem exigência de CPF, RG, foto de documento ou endereço residencial no cadastro padrão).</p>
+          <p>3.2. O aceite eletrônico vinculado ao accepted_full_name comprova a declaração de vontade na conta autenticada, sem equivaler isoladamente à validação pericial.</p>
+          <p>3.3. O usuário responde pela licitude do uso em seu próprio dispositivo e guarda de credenciais; o fornecedor atua no tratamento estritamente necessário à operação, segurança e auditoria.</p>
+        </section>
+
+        <section>
+          <h2>Cláusula 4 — Responsabilidade do usuário (cível, criminal e operacional)</h2>
+          <p>4.1. Todo ato praticado por meio da conta, credenciais, sessões ou aparelhos vinculados é de responsabilidade do usuário.</p>
+          <p>4.2. O usuário responde, nos limites da legislação aplicável, pelos danos cíveis comprovadamente causados (incluindo indenizações a terceiros) e pelas infrações penais, administrativas ou trabalhistas decorrentes de seus atos ilícitos, fraudulentos, abusivos, negligentes ou não autorizados.</p>
+          <p>4.3. Em notificações, inquéritos ou processos, cada parte responde pelos atos que lhe sejam legalmente atribuíveis.</p>
+        </section>
+
+        <section>
+          <h2>Cláusula 5 — Dever de indenização, direito de regresso proporcional e limites legais</h2>
+          <p>5.1. Nos termos da legislação aplicável (incluindo art. 42, § 4º, da LGPD, quando aplicável), o usuário responde integralmente por eventual mau uso ilícito, cabendo ao titular direito de regresso proporcional à participação do usuário no evento danoso, nos limites da lei.</p>
+          <p>5.2. Registros íntegros de sessão, histórico de aceite e auditoria servem como base probatória.</p>
+          <p>5.3. Não se afastam responsabilidades legalmente indisponíveis nem normas cogentes de proteção ao consumidor ou da LGPD.</p>
+        </section>
+
+        <section>
+          <h2>Cláusula 6 — Segurança, auditoria, suspensão e exclusão de conta</h2>
+          <p>6.1. O fornecedor pode registrar metadados técnicos mínimos e suspender, revogar sessões ou encerrar contas diante de indício fundado de abuso, fraude, ordem legal ou risco à segurança.</p>
+          <p>6.2. O usuário pode solicitar a exclusão da conta e dos dados pessoais dentro e fora do aplicativo (inclusive pelo e-mail <a href="mailto:focus.inf31@gmail.com">focus.inf31@gmail.com</a>), ressalvada a retenção excepcional delimitada por lei.</p>
+        </section>
+
+        <section>
+          <h2>Cláusula 7 — Pré-publicação, modo de teste, alterações e reaceite</h2>
+          <p>7.1. Durante a fase de pré-publicação e teste na Google Play Store, o aplicativo é fornecido no estado em que se encontra (as is), e este instrumento poderá passar por validação final por advogado inscrito na OAB antes da distribuição pública definitiva.</p>
+          <p>7.2. Alterações relevantes exigirão novo aceite explícito.</p>
+        </section>
+
+        <section>
+          <h2>Cláusula 8 — Lei aplicável e foro</h2>
+          <p>8.1. Aplica-se a legislação brasileira, com foro de referência em Cuiabá — MT, ressalvadas hipóteses de foro legalmente cogente.</p>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <p><strong>Versão de referência:</strong> <code>1.4-ready</code></p>
+      <p><strong>SHA-256 de referência:</strong> <code>8833F717F129C039F56C9364D17491B0825691337E09344372482D7B92DDBE83</code></p>
+    </footer>
+  </div>
+</body>
+</html>
